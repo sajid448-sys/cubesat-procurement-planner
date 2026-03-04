@@ -1,0 +1,149 @@
+{
+  "components": [
+    {
+      "component_id": "EPS-001",
+      "subsystem": "Power",
+      "quantity_needed": 1,
+      "suppliers": [
+        {
+          "supplier_id": "SolarInc",
+          "unit_cost": 1200.0,
+          "lead_time_days": 45,
+          "moq": 1
+        },
+        {
+          "supplier_id": "PowerSpace",
+          "unit_cost": 980.0,
+          "lead_time_days": 60,
+          "moq": 2
+        },
+        {
+          "supplier_id": "CubePower",
+          "unit_cost": 1100.0,
+          "lead_time_days": 30,
+          "moq": 1
+        }
+      ]
+    },
+    {
+      "component_id": "BAT-001",
+      "subsystem": "Power",
+      "quantity_needed": 2,
+      "suppliers": [
+        {
+          "supplier_id": "SolarInc",
+          "unit_cost": 350.0,
+          "lead_time_days": 40,
+          "moq": 2
+        },
+        {
+          "supplier_id": "PowerSpace",
+          "unit_cost": 320.0,
+          "lead_time_days": 55,
+          "moq": 4
+        }
+      ]
+    },
+    {
+      "component_id": "OBC-001",
+      "subsystem": "C&DH",
+      "quantity_needed": 1,
+      "suppliers": [
+        {
+          "supplier_id": "SpaceComp",
+          "unit_cost": 2200.0,
+          "lead_time_days": 90,
+          "moq": 1
+        },
+        {
+          "supplier_id": "RadHardSys",
+          "unit_cost": 2800.0,
+          "lead_time_days": 70,
+          "moq": 1
+        },
+        {
+          "supplier_id": "NanoComp",
+          "unit_cost": 1950.0,
+          "lead_time_days": 100,
+          "moq": 1
+        }
+      ]
+    },
+    {
+      "component_id": "MEM-001",
+      "subsystem": "C&DH",
+      "quantity_needed": 2,
+      "suppliers": [
+        {
+          "supplier_id": "SpaceComp",
+          "unit_cost": 180.0,
+          "lead_time_days": 35,
+          "moq": 2
+        },
+        {
+          "supplier_id": "NanoComp",
+          "unit_cost": 160.0,
+          "lead_time_days": 50,
+          "moq": 4
+        }
+      ]
+    },
+    {
+      "component_id": "TRX-UHF",
+      "subsystem": "Comms",
+      "quantity_needed": 1,
+      "suppliers": [
+        {
+          "supplier_id": "CommsLab",
+          "unit_cost": 1500.0,
+          "lead_time_days": 75,
+          "moq": 1
+        },
+        {
+          "supplier_id": "NanoAvionics",
+          "unit_cost": 1650.0,
+          "lead_time_days": 55,
+          "moq": 1
+        }
+      ]
+    },
+    {
+      "component_id": "RW-001",
+      "subsystem": "ADCS",
+      "quantity_needed": 4,
+      "suppliers": [
+        {
+          "supplier_id": "ADCS-Pro",
+          "unit_cost": 800.0,
+          "lead_time_days": 65,
+          "moq": 2
+        },
+        {
+          "supplier_id": "NanoAvionics",
+          "unit_cost": 720.0,
+          "lead_time_days": 80,
+          "moq": 4
+        }
+      ]
+    },
+    {
+      "component_id": "MAG-001",
+      "subsystem": "ADCS",
+      "quantity_needed": 1,
+      "suppliers": [
+        {
+          "supplier_id": "ADCS-Pro",
+          "unit_cost": 450.0,
+          "lead_time_days": 40,
+          "moq": 1
+        },
+        {
+          "supplier_id": "SensorsSpace",
+          "unit_cost": 420.0,
+          "lead_time_days": 50,
+          "moq": 2
+        }
+      ]
+    }
+  ]
+}

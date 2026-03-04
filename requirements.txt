@@ -1,0 +1,7 @@
+# CubeSat procurement planner – minimal dependencies
+# Python 3.10+
+
+# MILP solver and modeling
+PuLP>=2.7.0
+
+# CBC is bundled with PuLP on many platforms; alternatively install coinor-cbc.
